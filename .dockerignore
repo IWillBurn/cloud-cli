@@ -1,0 +1,7 @@
+build/
+.git/
+.gitignore
+*.md
+.docker/
+.idea/
+.vscode/
